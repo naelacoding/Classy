@@ -10,5 +10,5 @@ https://classy.my.id
 * **Mahasiswa:** `mhs1` / `mhs1`
 
 ### Fitur Aplikasi
-* **Mahasiswa:** Registrasi dan login akun, melihat jadwal mata kuliah harian, menambahkan dan memantau daftar deadline tugas, serta menandai status tugas yang sudah selesai.
-* **Admin:** Kelola data akun mahasiswa, manajemen data mata kuliah dan jadwal perkuliahan, serta pemantauan aktivitas sistem.
+* **Mahasiswa:** Registrasi dan login akun, melihat jadwal mata kuliah harian, melihat tugas dan mengakses link pengumpulan tugas, dan memberikan komentar pada jadwal yang admin upload.
+* **Admin:** Menginput jadwal dan mata kuliah, mengupload tugas, dan dapat membalas komen dari mahasisswa.
